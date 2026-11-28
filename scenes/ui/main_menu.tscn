@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dhbg4vl20kw7s"]
+
+[ext_resource type="Script" uid="uid://fm5irt6qrptn" path="res://scenes/ui/main_menu.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/ball/ball.tscn" id="2_fe2o3"]
+
+[node name="MainMenu" type="CanvasLayer" unique_id=319275177]
+script = ExtResource("1")
+
+[node name="Ball" parent="." unique_id=1902028084 instance=ExtResource("2_fe2o3")]
+position = Vector2(96, 176)

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="UpgradeData" format=3 uid="uid://bw7t33y83vldc"]
+
+[ext_resource type="Script" uid="uid://63fsw4qo3l4u" path="res://resources/upgrade_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "reward"
+title = "Награда за гол"
+description = "Увеличивает награду за гол"
+tree_pos = Vector2(0, -1)
+icon_color = Color(1, 0.05, 0.05, 1)
+base_cost = 2.0
+cost_growth = 1.6
+max_level = 8
+stat_key = "reward"
+per_level = 1.0

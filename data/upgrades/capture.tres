@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="UpgradeData" format=3 uid="uid://csahcyg77pdwg"]
+
+[ext_resource type="Script" uid="uid://63fsw4qo3l4u" path="res://resources/upgrade_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://5lc58dcuh23m" path="res://magnet_squished.png" id="1_witt2"]
+
+[resource]
+script = ExtResource("1")
+id = "capture"
+title = "Стоп!"
+description = "Лунка ловит более быстрый мяч"
+parent_id = "reward"
+tree_pos = Vector2(1, -2)
+icon = ExtResource("1_witt2")
+base_cost = 15.0
+cost_growth = 1.6
+max_level = 10
+stat_key = "capture_speed"
+per_level = 12.0

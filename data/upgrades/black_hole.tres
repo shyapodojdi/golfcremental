@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="UpgradeData" format=3 uid="uid://h4of75l5tl38"]
+
+[ext_resource type="Script" uid="uid://63fsw4qo3l4u" path="res://resources/upgrade_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://fbbguafiso5h" path="res://black_hole.png" id="1_w5ycl"]
+
+[resource]
+script = ExtResource("1")
+id = "blackhole"
+title = "Чёрная дыра"
+description = "Лунка притягивает мяч"
+parent_id = "capture"
+tree_pos = Vector2(2, -3)
+icon_color = Color(0.21960784, 0.09411765, 0.14509805, 1)
+icon = ExtResource("1_w5ycl")
+base_cost = 50.0
+cost_growth = 1.7
+max_level = 5
+stat_key = "gravity"
+per_level = 150.0

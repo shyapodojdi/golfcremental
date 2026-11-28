@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://c278byr1c7p34"]
+
+[ext_resource type="Script" uid="uid://dq0xv1s0wttqp" path="res://scenes/objects/bumper.gd" id="1"]
+[ext_resource type="Shader" uid="uid://ddheqshw03sce" path="res://shaders/neon_pulse.gdshader" id="2"]
+[ext_resource type="Texture2D" uid="uid://chuq0qddbd085" path="res://bumper.png" id="3_omqg3"]
+
+[sub_resource type="ShaderMaterial" id="Neon"]
+shader = ExtResource("2")
+shader_parameter/intensity = 1.2
+shader_parameter/pulse_speed = 3.0
+shader_parameter/pulse_amount = 0.08
+
+[sub_resource type="CircleShape2D" id="Circle"]
+radius = 8.0
+
+[node name="Bumper" type="Area2D" unique_id=83679713]
+material = SubResource("Neon")
+collision_layer = 4
+script = ExtResource("1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1323729816]
+shape = SubResource("Circle")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1009414267]
+texture = ExtResource("3_omqg3")

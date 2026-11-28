@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="UpgradeData" format=3 uid="uid://cmmbykmc1wqqp"]
+
+[ext_resource type="Script" uid="uid://63fsw4qo3l4u" path="res://resources/upgrade_data.gd" id="1_5tghc"]
+[ext_resource type="Texture2D" uid="uid://gyvmqnacqd3w" path="res://size.png" id="1_owl1y"]
+
+[resource]
+script = ExtResource("1_5tghc")
+id = "size"
+title = "Размер лунки"
+description = "Увеличивает лунку"
+parent_id = "multiplier"
+tree_pos = Vector2(1, -4)
+icon_color = Color(0, 0, 0, 1)
+icon = ExtResource("1_owl1y")
+max_level = 10
+currency = 1
+stat_key = "size"
+per_level = 0.1
+metadata/_custom_type_script = "uid://63fsw4qo3l4u"

@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://2q87qx67j5vh"]
+
+[ext_resource type="PackedScene" uid="uid://d2x3tuonc6gq0" path="res://scenes/level/level.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/ui/upgrade_tree.tscn" id="3"]
+[ext_resource type="Shader" uid="uid://dmlncqnxw2aqd" path="res://shaders/crt_post.gdshader" id="4"]
+[ext_resource type="Script" uid="uid://cg5mlhcrws86x" path="res://scenes/main.gd" id="5"]
+[ext_resource type="Shader" uid="uid://52yobu8fh25s" path="res://shaders/pixelate.gdshader" id="6"]
+
+[sub_resource type="Environment" id="Env"]
+background_mode = 3
+glow_enabled = true
+glow_intensity = 0.5
+glow_strength = 0.9
+glow_bloom = 0.1
+
+[sub_resource type="ShaderMaterial" id="Pixel"]
+shader = ExtResource("6")
+shader_parameter/base_size = Vector2(640, 360)
+shader_parameter/pixel_size = 1.0
+shader_parameter/color_steps = 0
+shader_parameter/dither = 0.0
+
+[sub_resource type="ShaderMaterial" id="CRT"]
+shader = ExtResource("4")
+shader_parameter/curvature = 0.025
+shader_parameter/aberration = 0.0007
+shader_parameter/scanline_strength = 0.04
+shader_parameter/scanline_count = 360.0
+shader_parameter/vignette_strength = 0.22
+
+[node name="Main" type="Node" unique_id=1931813695]
+script = ExtResource("5")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=312258896]
+environment = SubResource("Env")
+
+[node name="Level" parent="." unique_id=1907807663 instance=ExtResource("1")]
+
+[node name="HUD" parent="." unique_id=938538339 instance=ExtResource("2")]
+
+[node name="UpgradeTree" parent="." unique_id=1240337602 instance=ExtResource("3")]
+
+[node name="PixelFilter" type="CanvasLayer" parent="." unique_id=125167766]
+layer = 99
+
+[node name="Screen" type="ColorRect" parent="PixelFilter" unique_id=6461317]
+material = SubResource("Pixel")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="CRT" type="CanvasLayer" parent="." unique_id=372514619]
+layer = 100
+
+[node name="Screen" type="ColorRect" parent="CRT" unique_id=1053873544]
+material = SubResource("CRT")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2

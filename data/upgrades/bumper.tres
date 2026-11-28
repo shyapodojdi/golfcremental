@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="UpgradeData" format=3 uid="uid://dk1cwqp342e2t"]
+
+[ext_resource type="Script" uid="uid://63fsw4qo3l4u" path="res://resources/upgrade_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://coder23mj028d" path="res://bumper_upgrade.png" id="1_bcjj4"]
+[ext_resource type="PackedScene" uid="uid://c278byr1c7p34" path="res://scenes/objects/bumper.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "bumper"
+title = "Бампер"
+description = "Ставит на поле ещё один бампер"
+kind = 1
+parent_id = "power"
+tree_pos = Vector2(-1, -3)
+icon_color = Color(0.3882353, 0.60784316, 1, 1)
+icon = ExtResource("1_bcjj4")
+base_cost = 20.0
+cost_growth = 1.5
+max_level = 6
+scene = ExtResource("2")
